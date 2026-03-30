@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Containers in Bootstrap</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+
+<div class="container bg-success">
+    <h1 class="display-3 fw-bold text-center mb-3 py-3 text-white"> Sports News</h1>
+</div>
+
+<section class="py-5 bg-info">
+    <div class="container-fluid">
+        <div class="row text-center">
+            <div class="col-lg-3 col-md-6 mb-4 bg-light">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB-K1ZCWL1UYbbtjbufzhKiUzeWL9q7CA6sw&s"
+                 class="img-fluid rounded mb-3" alt="Football">
+                   <h4>Football</h4>
+                   <p class="small text-muted">World's most popular sport</p>
+                   <p>Football is a game of strategy, teamwork, and speed. With millions of fans worldwide, it's known for iconic leagues and events.</p>
+                   <ul class="list-unstyled">
+                    <li><strong>Top League:</strong>American professional soccer club</li>
+                    <li><strong>Popular Player:</strong>Lionel Messi</li>
+                    <li><strong>Recent Champion:</strong>Inter Miami CF</li>
+                   </ul>
+                    <a href="#" class="btn btn-primary">Learn More</a>
+
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4 bg-light">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB-K1ZCWL1UYbbtjbufzhKiUzeWL9q7CA6sw&s"
+                    class="img-fluid rounded mb-3" alt="Football">
+                <h4>Football</h4>
+                <p class="small text-muted">World's most popular sport</p>
+                <p>Football is a game of strategy, teamwork, and speed. With millions of fans worldwide, it's known for iconic
+                    leagues and events.</p>
+                <ul class="list-unstyled">
+                    <li><strong>Top League:</strong>American professional soccer club</li>
+                    <li><strong>Popular Player:</strong>Lionel Messi</li>
+                    <li><strong>Recent Champion:</strong>Inter Miami CF</li>
+                </ul>
+                <a href="#" class="btn btn-primary">Learn More</a>
+            
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4 bg-light">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB-K1ZCWL1UYbbtjbufzhKiUzeWL9q7CA6sw&s"
+                    class="img-fluid rounded mb-3" alt="Football">
+                <h4>Football</h4>
+                <p class="small text-muted">World's most popular sport</p>
+                <p>Football is a game of strategy, teamwork, and speed. With millions of fans worldwide, it's known for iconic
+                    leagues and events.</p>
+                <ul class="list-unstyled">
+                    <li><strong>Top League:</strong>American professional soccer club</li>
+                    <li><strong>Popular Player:</strong>Lionel Messi</li>
+                    <li><strong>Recent Champion:</strong>Inter Miami CF</li>
+                </ul>
+                <a href="#" class="btn btn-primary">Learn More</a>
+            
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4 bg-light">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB-K1ZCWL1UYbbtjbufzhKiUzeWL9q7CA6sw&s"
+                    class="img-fluid rounded mb-3" alt="Football">
+                <h4>Football</h4>
+                <p class="small text-muted">World's most popular sport</p>
+                <p>Football is a game of strategy, teamwork, and speed. With millions of fans worldwide, it's known for iconic
+                    leagues and events.</p>
+                <ul class="list-unstyled">
+                    <li><strong>Top League:</strong>American professional soccer club</li>
+                    <li><strong>Popular Player:</strong>Lionel Messi</li>
+                    <li><strong>Recent Champion:</strong>Inter Miami CF</li>
+                </ul>
+                <a href="#" class="btn btn-primary">Learn More</a>
+            
+            </div>
+        </div>
+    </div>
+</section>
